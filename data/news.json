@@ -1,7 +1,7 @@
 [
   {
     "month": "2026.09",
-    "text": "Two first-author papers accepted to NeurIPS 2026: discrete latent reasoning and Bayesian long-video frame selection.",
+    "text": "Two first-author papers accepted to NeurIPS 2026!",
     "paper_ids": [
       "discrete-latent",
       "bayesian-grpo"
@@ -11,7 +11,7 @@
   },
   {
     "month": "2026.08",
-    "text": "Two papers accepted to EMNLP 2026: visual evidence for multi-agent consensus (Findings) and residual-memory-aware token merging (Main).",
+    "text": "Two papers accepted to EMNLP 2026: one Main and one Findings!",
     "paper_ids": [
       "seeing-before-agreeing",
       "residual-memory"
@@ -21,7 +21,7 @@
   },
   {
     "month": "2026.04",
-    "text": "Our work on self-adaptive interleaved visual reasoning accepted to ICML 2026.",
+    "text": "One paper accepted to ICML 2026!",
     "paper_ids": [
       "interleaved-reasoning"
     ],
@@ -30,7 +30,7 @@
   },
   {
     "month": "2026.04",
-    "text": "Our work on interpretability-guided latent reasoning accepted to ACL 2026 (Main).",
+    "text": "One first-author paper accepted to ACL 2026 (Main)!",
     "paper_ids": [
       "latent-intervention"
     ],
@@ -39,7 +39,7 @@
   },
   {
     "month": "2026.01",
-    "text": "Context Tokens are Anchors accepted to ICLR 2026.",
+    "text": "One paper accepted to ICLR 2026!",
     "paper_ids": [
       "cota"
     ],
@@ -48,7 +48,7 @@
   },
   {
     "month": "2026.01",
-    "text": "Our work on short-drama quality assessment accepted to WWW 2026.",
+    "text": "One paper accepted to WWW 2026!",
     "paper_ids": [
       "dramaqa"
     ],
@@ -57,7 +57,7 @@
   },
   {
     "month": "2025.11",
-    "text": "D³ToM accepted to AAAI 2026.",
+    "text": "Our first-author paper D³ToM accepted to AAAI 2026!",
     "paper_ids": [
       "d3tom"
     ],

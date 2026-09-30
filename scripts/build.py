@@ -25,7 +25,7 @@ def render_paper(p):
       </div>
     </article>'''
 
-news_html='\n'.join(f'<li><time datetime="{n["month"].replace(".","-")}">{n["month"]}</time><span>🎉 {esc(n["text"].rstrip(".!"))}! <a class="news-link" href="#{n["paper_ids"][0]}" aria-label="View related paper for {n["month"]}">↗</a></span></li>' for n in news)
+news_html='\n'.join(f'<li><a class="news-date" href="#{n["paper_ids"][0]}" aria-label="Related paper, {n["month"]}"><time datetime="{n["month"].replace(".","-")}">{n["month"]}</time></a><span>🎉 {esc(n["text"].rstrip(".!"))}!</span></li>' for n in news)
 template=(ROOT/'scripts/page.html').read_text()
 for key,value in {'NEWS':news_html,'ACCEPTED':'\n'.join(render_paper(p) for p in papers if p['status']=='accepted'),'PREPRINTS':'\n'.join(render_paper(p) for p in papers if p['status']=='preprint')}.items():
     template=template.replace('{{'+key+'}}',value)
