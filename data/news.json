@@ -1,0 +1,67 @@
+[
+  {
+    "month": "2026.09",
+    "text": "Two first-author papers accepted to NeurIPS 2026: discrete latent reasoning and Bayesian long-video frame selection.",
+    "paper_ids": [
+      "discrete-latent",
+      "bayesian-grpo"
+    ],
+    "notification_date": "2026-09-24",
+    "source": "https://neurips.cc/Conferences/2026/Dates"
+  },
+  {
+    "month": "2026.08",
+    "text": "Two papers accepted to EMNLP 2026: visual evidence for multi-agent consensus (Findings) and residual-memory-aware token merging (Main).",
+    "paper_ids": [
+      "seeing-before-agreeing",
+      "residual-memory"
+    ],
+    "notification_date": "2026-08-20",
+    "source": "https://2026.emnlp.org/calls/main_conference_papers/"
+  },
+  {
+    "month": "2026.04",
+    "text": "Our work on self-adaptive interleaved visual reasoning accepted to ICML 2026.",
+    "paper_ids": [
+      "interleaved-reasoning"
+    ],
+    "notification_date": "2026-04-30",
+    "source": "https://icml.cc/Conferences/2026/Dates"
+  },
+  {
+    "month": "2026.04",
+    "text": "Our work on interpretability-guided latent reasoning accepted to ACL 2026 (Main).",
+    "paper_ids": [
+      "latent-intervention"
+    ],
+    "notification_date": "2026-04-04",
+    "source": "https://2026.aclweb.org/"
+  },
+  {
+    "month": "2026.01",
+    "text": "Context Tokens are Anchors accepted to ICLR 2026.",
+    "paper_ids": [
+      "cota"
+    ],
+    "notification_date": "2026-01-25",
+    "source": "https://iclr.cc/Conferences/2026/Dates"
+  },
+  {
+    "month": "2026.01",
+    "text": "Our work on short-drama quality assessment accepted to WWW 2026.",
+    "paper_ids": [
+      "dramaqa"
+    ],
+    "notification_date": "2026-01-13",
+    "source": "https://www2026.thewebconf.org/calls/industry.html"
+  },
+  {
+    "month": "2025.11",
+    "text": "D³ToM accepted to AAAI 2026.",
+    "paper_ids": [
+      "d3tom"
+    ],
+    "notification_date": "2025-11-08",
+    "source": "https://aaai.org/conference/aaai/aaai-26/main-technical-track-call/"
+  }
+]

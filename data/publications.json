@@ -1,0 +1,404 @@
+[
+  {
+    "id": "discrete-latent",
+    "title": "Why Struggle with Continuous Latents? Interpretable Discrete Latent Reasoning via Rendered Compression",
+    "authors": [
+      "Shuochen Chang",
+      "Qingyang Liu",
+      "Shaobo Wang",
+      "Bingjie Gao",
+      "Qianli Ma",
+      "Haonan Zhao",
+      "Yibo Miao",
+      "Yulin Sun",
+      "Zelin Peng",
+      "Jiangtong Li",
+      "Li Niu"
+    ],
+    "venue": "NeurIPS 2026",
+    "role": "First author",
+    "status": "accepted",
+    "summary": "Compresses rendered reasoning traces into discrete latent tokens for supervised and reinforcement learning.",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/pdf/2606.29712"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/Miraclecsc/Discrete-Latent-Reasoning"
+      }
+    ],
+    "image": "assets/images/papers/discrete-latent.png",
+    "image_alt": "Overview of rendered compression and discrete latent reasoning.",
+    "image_source": "https://arxiv.org/html/2606.29712v1/model_4.png"
+  },
+  {
+    "id": "bayesian-grpo",
+    "title": "From Label Priors to Task Evidence: Long-Video Frame Selection via Bayesian GRPO",
+    "authors": [
+      "Shuochen Chang",
+      "Bingjie Gao",
+      "Qingyang Liu",
+      "Qianli Ma",
+      "Yibo Miao",
+      "Haonan Zhao",
+      "Zhaohe Liao",
+      "Xiaofeng Zhang",
+      "Jiangtong Li",
+      "Li Niu"
+    ],
+    "venue": "NeurIPS 2026",
+    "role": "First author",
+    "status": "accepted",
+    "summary": "Uses Bayesian GRPO to select task-relevant frames rather than rely on label priors in long videos.",
+    "links": [],
+    "image": "",
+    "image_alt": "",
+    "image_source": ""
+  },
+  {
+    "id": "latent-intervention",
+    "title": "Unlocking the Black Box of Latent Reasoning: An Interpretability-Guided Approach to Intervention",
+    "authors": [
+      "Shuochen Chang",
+      "Tong Bai",
+      "Xiaofeng Zhang",
+      "Qianli Ma",
+      "Qingyang Liu",
+      "Zhaohe Liao",
+      "Yibo Miao",
+      "Li Niu"
+    ],
+    "venue": "ACL 2026 Main",
+    "role": "First author",
+    "status": "accepted",
+    "summary": "Uses interpretability probes to guide training-free interventions that improve latent reasoning accuracy.",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/pdf/2606.01243"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/Miraclecsc/Interpretable-Latent-Intervention"
+      }
+    ],
+    "image": "assets/images/papers/latent-intervention.png",
+    "image_alt": "Latent reasoning analysis from the paper repository.",
+    "image_source": "https://raw.githubusercontent.com/Miraclecsc/Interpretable-Latent-Intervention/main/assets/coconut.pdf.png"
+  },
+  {
+    "id": "d3tom",
+    "title": "D³ToM: Decider-Guided Dynamic Token Merging for Accelerating Diffusion MLLMs",
+    "authors": [
+      "Shuochen Chang",
+      "Xiaofeng Zhang",
+      "Qingyang Liu",
+      "Li Niu"
+    ],
+    "venue": "AAAI 2026",
+    "role": "First author",
+    "status": "accepted",
+    "summary": "Merges visual tokens using decider-token importance to accelerate diffusion MLLMs without retraining.",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/pdf/2511.12280"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/bcmi/D3ToM-Diffusion-MLLM"
+      }
+    ],
+    "image": "assets/images/papers/d3tom.png",
+    "image_alt": "D³ToM decider-guided token merging architecture.",
+    "image_source": "https://arxiv.org/html/2511.12280v1/imgs/model.png"
+  },
+  {
+    "id": "seeing-before-agreeing",
+    "title": "Seeing Before Agreeing: Aligning Multi-Agent Consensus with Visual Evidence",
+    "authors": [
+      "Yuhan Wang*",
+      "Shuochen Chang*",
+      "Yalin Feng",
+      "Dongsheng Ma",
+      "Yuanzi Li",
+      "Zhengren Wang",
+      "Yinglong Yang",
+      "Yufei Chen",
+      "Yikang Wang",
+      "Shaoxu Sun",
+      "Wentao Zhang"
+    ],
+    "venue": "EMNLP 2026 Findings",
+    "role": "Co-first author",
+    "status": "accepted",
+    "summary": "Verifies and revises shared visual evidence to guide multi-agent consensus in visual question answering.",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/pdf/2605.30698"
+      }
+    ],
+    "image": "assets/images/papers/seeing-before-agreeing.png",
+    "image_alt": "Comparison of answer agreement and visually grounded evidence.",
+    "image_source": "https://arxiv.org/html/2605.30698v1/motivation.png"
+  },
+  {
+    "id": "residual-memory",
+    "title": "Residual-Memory-aware Token Merging for Accelerating Diffusion MLLMs",
+    "authors": [
+      "Yifei Bao",
+      "Jingxing Zhong",
+      "Shuochen Chang",
+      "Yifan Wang",
+      "Xingyou Fang",
+      "Pengfei Guo",
+      "Xiaofeng Zhang"
+    ],
+    "venue": "EMNLP 2026 Main",
+    "role": "Third author",
+    "status": "accepted",
+    "summary": "Uses residual-memory-aware token merging to accelerate diffusion MLLMs.",
+    "links": [],
+    "image": "",
+    "image_alt": "",
+    "image_source": ""
+  },
+  {
+    "id": "interleaved-reasoning",
+    "title": "Breaking Dual Bottlenecks: Evolving Unified Multimodal Models into Self-Adaptive Interleaved Visual Reasoners",
+    "authors": [
+      "Qingyang Liu",
+      "Bingjie Gao",
+      "Canmiao Fu",
+      "Zhipeng Huang",
+      "Chen Li",
+      "Feng Wang",
+      "Shuochen Chang",
+      "Shaobo Wang",
+      "Yali Wang",
+      "Keming Ye",
+      "Jiangtong Li",
+      "Li Niu"
+    ],
+    "venue": "ICML 2026",
+    "role": "Seventh author",
+    "status": "accepted",
+    "summary": "Trains unified multimodal models to generate, reflect, and plan with interleaved visual reasoning.",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/pdf/2605.14709"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/WeChatCV/Interleaved_Visual_Reasoner"
+      }
+    ],
+    "image": "assets/images/papers/interleaved-reasoning.png",
+    "image_alt": "Interleaved visual reasoning tasks.",
+    "image_source": "https://raw.githubusercontent.com/WeChatCV/Interleaved_Visual_Reasoner/main/assets/task.png"
+  },
+  {
+    "id": "cota",
+    "title": "Context Tokens are Anchors: Understanding the Repetition Curse in dMLLMs from an Information Flow Perspective",
+    "authors": [
+      "Qiyan Zhao*",
+      "Xiaofeng Zhang*",
+      "Shuochen Chang",
+      "Qianyu Chen",
+      "Xiaosong Yuan",
+      "Xuhang Chen",
+      "Luoqi Liu",
+      "Jiajun Zhang",
+      "Xu-Yao Zhang",
+      "Da-Han Wang"
+    ],
+    "venue": "ICLR 2026",
+    "role": "Third author",
+    "status": "accepted",
+    "summary": "Reduces cache-induced repetition by preserving context-token information flow and adjusting decoding confidence.",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/pdf/2601.20520"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/ErikZ719/CoTA"
+      }
+    ],
+    "image": "assets/images/papers/cota.png",
+    "image_alt": "Context information flow and the repetition problem in diffusion MLLMs.",
+    "image_source": "https://raw.githubusercontent.com/ErikZ719/CoTA/main/images/motivation.png"
+  },
+  {
+    "id": "dramaqa",
+    "title": "Bridging Visual Dynamics and Narrative Reasoning: Multimodal Large Language Models for Short Drama Quality Assessment",
+    "authors": [
+      "Qingyang Liu*",
+      "Jiangtong Li*",
+      "Zelin Peng",
+      "Shaobo Wang",
+      "Zhaohe Liao",
+      "Shuochen Chang",
+      "Bingjie Gao",
+      "Haonan Zhao",
+      "Mu Liu",
+      "Jidong Jiang",
+      "Li Niu"
+    ],
+    "venue": "WWW 2026",
+    "role": "Sixth author",
+    "status": "accepted",
+    "summary": "Combines visual and narrative reasoning with preference-aligned rewards to assess short-drama quality.",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://dl.acm.org/doi/pdf/10.1145/3774904.3792827"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/Narumi-Maria/Short-Drama-Quality-Assessment"
+      }
+    ],
+    "image": "assets/images/papers/dramaqa.png",
+    "image_alt": "Short-drama quality assessment task illustration.",
+    "image_source": "https://raw.githubusercontent.com/Narumi-Maria/Short-Drama-Quality-Assessment/main/assets/task_illustration.png"
+  },
+  {
+    "id": "switch-swe",
+    "title": "Switch-SWE: Do Coding Agents Hold Focus When Switching Between Unfinished Tasks?",
+    "authors": [
+      "Shuochen Chang",
+      "Qianli Ma",
+      "Yibo Miao",
+      "Qingyang Liu",
+      "Bingjie Gao",
+      "Haonan Zhao",
+      "Siyu Sun",
+      "Yulin Sun",
+      "Han Zhao",
+      "Jiangtong Li"
+    ],
+    "venue": "ICLR 2027 Under Review",
+    "role": "First author",
+    "status": "preprint",
+    "summary": "Evaluates coding-agent task resumption and improves recovery with task-aware context management.",
+    "links": [],
+    "image": "",
+    "image_alt": "",
+    "image_source": ""
+  },
+  {
+    "id": "blamebench",
+    "title": "BlameBench: Diagnosing Atomic Perception in Multimodal Reasoning Benchmarks",
+    "authors": [
+      "Shuochen Chang",
+      "Meng Ziyang",
+      "Qianli Ma",
+      "Baoqi Pei",
+      "Yuqi Zhang",
+      "Zihui Cheng",
+      "Zejia Weng",
+      "Jiangtong Li"
+    ],
+    "venue": "ICLR 2027 Under Review",
+    "role": "First author",
+    "status": "preprint",
+    "summary": "Separates perception from reasoning with 2,500 task-grounded questions to diagnose multimodal models.",
+    "links": [],
+    "image": "",
+    "image_alt": "",
+    "image_source": ""
+  },
+  {
+    "id": "visual-thought",
+    "title": "Stabilizing Latent Visual Reasoning with Multi-Step Visual-Thought Alignment",
+    "authors": [
+      "Tong Bai*",
+      "Shuochen Chang*",
+      "Xiaosong Yuan",
+      "Xiaofeng Zhang"
+    ],
+    "venue": "AAAI 2027 Under Review",
+    "role": "Co-first author",
+    "status": "preprint",
+    "summary": "Aligns multi-step visual latent states with a frozen text decoder during training for efficient inference.",
+    "links": [],
+    "image": "",
+    "image_alt": "",
+    "image_source": ""
+  },
+  {
+    "id": "deltaedit",
+    "title": "DeltaEdit: In-context Image Editing with Pair-wise Image Instruction",
+    "authors": [
+      "Bingjie Gao*",
+      "Shuochen Chang*",
+      "Qingyang Liu",
+      "Shuai Yang",
+      "Fengjun Guo",
+      "Li Niu"
+    ],
+    "venue": "AAAI 2027 Under Review",
+    "role": "Co-first author",
+    "status": "preprint",
+    "summary": "Uses paired images as instructions to specify transformations for in-context image editing.",
+    "links": [],
+    "image": "",
+    "image_alt": "",
+    "image_source": ""
+  },
+  {
+    "id": "tool-speculation",
+    "title": "Accelerating Agentic Multimodal LLMs via Asynchronous Tool-Trajectory Speculation",
+    "authors": [
+      "Qianli Ma",
+      "Zhongtian Gao",
+      "Shibo Wang",
+      "Guanzhou Lan",
+      "Shuochen Chang",
+      "Zhipeng Zhang"
+    ],
+    "venue": "ICLR 2027 Under Review",
+    "role": "Fifth author",
+    "status": "preprint",
+    "summary": "Overlaps small-model tool exploration with large-model assessment for 1.34–2.70× end-to-end speedups.",
+    "links": [],
+    "image": "",
+    "image_alt": "",
+    "image_source": ""
+  },
+  {
+    "id": "omnipresent",
+    "title": "OmniPresent: Generating Coherent Presentation Suites with Self-Improving Planners",
+    "authors": [
+      "Qianli Ma",
+      "Jipeng Xiao",
+      "Siyu Wang",
+      "Zhiheng Tian",
+      "Wangyu Feng",
+      "Shibo Wang",
+      "Chang Guo",
+      "Shuochen Chang",
+      "Qingyang Liu",
+      "Zhipeng Zhang"
+    ],
+    "venue": "ICLR 2027 Under Review",
+    "role": "Eighth author",
+    "status": "preprint",
+    "summary": "Generates presentation suites with shared content planning, cross-format verification, and self-improving planners.",
+    "links": [
+      {
+        "label": "Preprint, earlier version",
+        "url": "https://arxiv.org/pdf/2607.02590"
+      }
+    ],
+    "image": "assets/images/papers/omnipresent.png",
+    "image_alt": "OmniPresent architecture from the earlier public preprint.",
+    "image_source": "https://arxiv.org/html/2607.02590v1/OmniPresent-0507-v2.png"
+  }
+]
