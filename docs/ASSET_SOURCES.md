@@ -19,3 +19,5 @@ The profile image was supplied by the site owner.
 - **Bridging Visual Dynamics and Narrative Reasoning: Multimodal Large Language Models for Short Drama Quality Assessment**: [assets/images/papers/dramaqa.png](https://raw.githubusercontent.com/Narumi-Maria/Short-Drama-Quality-Assessment/main/assets/task_illustration.png)
 
 - **OmniPresent: Generating Coherent Presentation Suites with Self-Improving Planners**: [assets/images/papers/omnipresent.png](https://arxiv.org/html/2607.02590v1/OmniPresent-0507-v2.png)
+
+- **SJTU logo**: https://whynothaha.github.io/personal_page/images/sjtu_logo.png (Shanghai Jiao Tong University emblem, as used on the reference homepage).
