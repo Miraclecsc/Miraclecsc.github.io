@@ -18,13 +18,14 @@ class Page(HTMLParser):
         if tag=='img':self.images.append(a)
 page=Page(); content=(ROOT/'index.html').read_text();page.feed(content)
 assert len(page.ids)==len(set(page.ids)), 'Duplicate IDs'
-assert page.sections==['about-me','education','experience','news','publications','honors']
+assert page.sections==['about-me','education','news','publications','experience','honors']
 for ref in page.refs:
     if ref.startswith('#'):assert ref[1:] in page.ids,ref
     elif not urlsplit(ref).scheme:
         assert (ROOT/unquote(urlsplit(ref).path)).exists(),ref
 for img in page.images:
-    assert img.get('alt') and img.get('width') and img.get('height'),img
+    assert 'alt' in img and img.get('width') and img.get('height'),img
+    assert img['alt'] or img.get('aria-hidden')=='true',img
 papers=json.loads((ROOT/'data/publications.json').read_text())
 assert sum(p['status']=='accepted' for p in papers)==9
 assert sum(p['status']=='preprint' for p in papers)==6

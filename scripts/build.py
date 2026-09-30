@@ -3,6 +3,7 @@
 from pathlib import Path
 from html import escape as esc
 import json
+import hashlib
 
 ROOT = Path(__file__).resolve().parents[1]
 papers = json.loads((ROOT/'data/publications.json').read_text())
@@ -27,6 +28,7 @@ def render_paper(p):
 
 news_html='\n'.join(f'<li><a class="news-date" href="#{n["paper_ids"][0]}" aria-label="Related paper, {n["month"]}"><time datetime="{n["month"].replace(".","-")}">{n["month"]}</time></a><span>🎉 {esc(n["text"].rstrip(".!"))}!</span></li>' for n in news)
 template=(ROOT/'scripts/page.html').read_text()
+template=template.replace('{{STYLE_VERSION}}', hashlib.sha256((ROOT/'assets/css/style.css').read_bytes()).hexdigest()[:12])
 for key,value in {'NEWS':news_html,'ACCEPTED':'\n'.join(render_paper(p) for p in papers if p['status']=='accepted'),'PREPRINTS':'\n'.join(render_paper(p) for p in papers if p['status']=='preprint')}.items():
     template=template.replace('{{'+key+'}}',value)
 (ROOT/'index.html').write_text(template)

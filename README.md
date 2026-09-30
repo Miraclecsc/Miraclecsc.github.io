@@ -51,7 +51,7 @@ python3 scripts/check.py
 
 ## 设计与资料
 
-- 顺序：About Me → Education → Experience → News → Publications → Honors & Awards。
+- 顺序：About Me → Education → News → Publications → Experience → Honors & Awards。
 - 论文与作者位次以用户最新简历为准，保留 9 篇录用论文和 6 篇在投论文；没有把开源参考项目写成个人贡献。
 - News 使用会议官方录用通知月份，不以 arXiv 发布日期代替录用时间，也不将会议统一通知日说成个人收到邮件的精确日期。
 - 配图来自对应论文或作者仓库；没有公开配图的论文使用文字排版，不用其他论文的图片代替。
@@ -67,3 +67,5 @@ python3 scripts/check.py
 - 各栏目增加表情标识，教育使用 SJTU 校徽，不显示 GPA 和导师。
 - 左栏只保留学历与联系信息；实习只列公司、职位和时间。
 - News 固定 220px 高度，可独立滚动；日期可点击跳转到对应论文，消息以 🎉 开头、感叹号结尾。
+
+字体使用参考模板的 Trebuchet MS / Helvetica 字体栈。News 为 18px，论文标题为 21px，概括为 18px，作者为 17px；手机端适当缩放。CSS 自动附加内容哈希版本号，避免旧样式缓存。教育始终采用校徽与文字左右两列。

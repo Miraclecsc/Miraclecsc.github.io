@@ -21,3 +21,5 @@ The profile image was supplied by the site owner.
 - **OmniPresent: Generating Coherent Presentation Suites with Self-Improving Planners**: [assets/images/papers/omnipresent.png](https://arxiv.org/html/2607.02590v1/OmniPresent-0507-v2.png)
 
 - **SJTU logo**: https://whynothaha.github.io/personal_page/images/sjtu_logo.png (Shanghai Jiao Tong University emblem, as used on the reference homepage).
+
+- Sidebar icons: Font Awesome Free 6.x (https://github.com/FortAwesome/Font-Awesome), CC BY 4.0. SVG source notices retained.
