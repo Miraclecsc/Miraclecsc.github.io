@@ -6,7 +6,7 @@
 
 1. 在 GitHub 创建公开仓库 `miraclecsc.github.io`（如果用户名不是 `Miraclecsc`，仓库名使用 `你的用户名.github.io`）。
 2. 将本目录内的文件和文件夹上传至仓库根目录。根目录应直接包含 `index.html` 和 `assets/`，不要再套一层文件夹。
-3. 打开仓库 **Settings → Pages**，将 **Source** 设置为 **Deploy from a branch**，选择 **main / (root)**，保存。
+3. 打开仓库 **Settings → Pages**，将 **Source** 设置为 **Deploy from a branch**，选择 **master / (root)**，保存。
 4. 等待 GitHub Pages 部署完成后，访问 `https://miraclecsc.github.io/`。
 
 也支持项目仓库页面，例如 `https://用户名.github.io/personal_page/`：站内资源均采用相对路径。
@@ -52,7 +52,7 @@ python3 scripts/check.py
 ## 设计与资料
 
 - 顺序：About Me → Education → News → Publications → Experience → Honors & Awards。
-- 论文与作者位次以用户最新简历为准，保留 9 篇录用论文和 6 篇在投论文；没有把开源参考项目写成个人贡献。
+- 论文与作者位次以用户最新简历为准，保留 10 篇录用论文和 5 篇在投论文；没有把开源参考项目写成个人贡献。
 - News 使用会议官方录用通知月份，不以 arXiv 发布日期代替录用时间，也不将会议统一通知日说成个人收到邮件的精确日期。
 - 配图来自对应论文或作者仓库；没有公开配图的论文使用文字排版，不用其他论文的图片代替。
 - 页面无广告、统计脚本、外部字体或运行时第三方依赖。
@@ -65,7 +65,13 @@ python3 scripts/check.py
 
 - 保留原有内容顺序与论文图文布局，增大正文和论文标题字号。
 - 各栏目增加表情标识，教育使用 SJTU 校徽，不显示 GPA 和导师。
-- 左栏只保留学历与联系信息；实习只列公司、职位和时间。
+- 左栏只保留学历与联系信息；实习列公司、职位、时间及简要研究方向。
 - News 固定 220px 高度，可独立滚动；日期可点击跳转到对应论文，消息以 🎉 开头、感叹号结尾。
 
 字体使用参考模板的 Trebuchet MS / Helvetica 字体栈。News 为 18px，论文标题为 21px，概括为 18px，作者为 17px；手机端适当缩放。CSS 自动附加内容哈希版本号，避免旧样式缓存。教育始终采用校徽与文字左右两列。
+
+## Pages 404 排查（2026-12-15）
+
+当前发布来源是 `master / (root)`。账户为 GitHub Free 时，Pages 源仓库必须公开；私有仓库需要支持私有仓库 Pages 的付费方案。历史构建成功不代表当前仍有发布权限。本次 API 返回：`Page is disabled because the current plan does not support GitHub Pages for private repositories.`
+
+恢复前需由仓库所有者决定公开仓库或升级方案。公开会包含源码和 Git 历史。在投论文延续既有隐藏设置；数据已按新简历更新。

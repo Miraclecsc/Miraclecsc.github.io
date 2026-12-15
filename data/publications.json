@@ -22,16 +22,20 @@
     "links": [
       {
         "label": "Paper",
-        "url": "https://arxiv.org/pdf/2606.29712"
+        "url": "https://arxiv.org/abs/2606.29712v2"
       },
       {
         "label": "Code",
         "url": "https://github.com/Miraclecsc/Discrete-Latent-Reasoning"
+      },
+      {
+        "label": "Project",
+        "url": "https://mqleet.github.io/DLR/"
       }
     ],
     "image": "assets/images/papers/discrete-latent.png",
     "image_alt": "Overview of rendered compression and discrete latent reasoning.",
-    "image_source": "https://arxiv.org/html/2606.29712v1/model_4.png"
+    "image_source": "https://arxiv.org/html/2606.29712v2/model_4.png"
   },
   {
     "id": "bayesian-grpo",
@@ -52,10 +56,19 @@
     "role": "First author",
     "status": "accepted",
     "summary": "Uses Bayesian GRPO to select task-relevant frames rather than rely on label priors in long videos.",
-    "links": [],
-    "image": "",
-    "image_alt": "",
-    "image_source": ""
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2610.25418"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/Miraclecsc/Frame_Selection_GRPO"
+      }
+    ],
+    "image": "assets/images/papers/bayesian-grpo.png",
+    "image_alt": "Bayesian GRPO framework: keyframe selection, label-prior elicitation, and task-evidence posterior inference.",
+    "image_source": "https://arxiv.org/html/2610.25418v2/model.png"
   },
   {
     "id": "latent-intervention",
@@ -73,7 +86,7 @@
     "venue": "ACL 2026 Main",
     "role": "First author",
     "status": "accepted",
-    "summary": "Uses interpretability probes to guide training-free interventions that improve latent reasoning accuracy.",
+    "summary": "Uses interpretability probes to guide interventions that improve latent reasoning accuracy.",
     "links": [
       {
         "label": "Paper",
@@ -85,8 +98,8 @@
       }
     ],
     "image": "assets/images/papers/latent-intervention.png",
-    "image_alt": "Latent reasoning analysis from the paper repository.",
-    "image_source": "https://raw.githubusercontent.com/Miraclecsc/Interpretable-Latent-Intervention/main/assets/coconut.pdf.png"
+    "image_alt": "Accuracy gains from decode-time latent interventions across reasoning tasks.",
+    "image_source": "https://raw.githubusercontent.com/Miraclecsc/Interpretable-Latent-Intervention/main/assets/intervention_gains.pdf.png"
   },
   {
     "id": "d3tom",
@@ -116,11 +129,31 @@
     "image_source": "https://arxiv.org/html/2511.12280v1/imgs/model.png"
   },
   {
+    "id": "deltaedit",
+    "title": "Pairwise-Guided Image Stylization with Dual-Path Pairwise Guidance",
+    "authors": [
+      "Bingjie Gao*",
+      "Shuochen Chang*",
+      "Qingyang Liu",
+      "Shuai Yang",
+      "Fengjun Guo",
+      "Li Niu"
+    ],
+    "venue": "AAAI 2027",
+    "role": "Co-first author",
+    "status": "accepted",
+    "summary": "Uses paired images as instructions to specify transformations for in-context image editing.",
+    "links": [],
+    "image": "",
+    "image_alt": "",
+    "image_source": ""
+  },
+  {
     "id": "seeing-before-agreeing",
     "title": "Seeing Before Agreeing: Aligning Multi-Agent Consensus with Visual Evidence",
     "authors": [
-      "Yuhan Wang*",
-      "Shuochen Chang*",
+      "Yuhan Wang",
+      "Shuochen Chang",
       "Yalin Feng",
       "Dongsheng Ma",
       "Yuanzi Li",
@@ -132,7 +165,7 @@
       "Wentao Zhang"
     ],
     "venue": "EMNLP 2026 Findings",
-    "role": "Co-first author",
+    "role": "Second author",
     "status": "accepted",
     "summary": "Verifies and revises shared visual evidence to guide multi-agent consensus in visual question answering.",
     "links": [
@@ -287,10 +320,23 @@
     "role": "First author",
     "status": "preprint",
     "summary": "Evaluates coding-agent task resumption and improves recovery with task-aware context management.",
-    "links": [],
-    "image": "",
-    "image_alt": "",
-    "image_source": ""
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2611.02017"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/Miraclecsc/Switch-SWE"
+      },
+      {
+        "label": "Project",
+        "url": "https://mqleet.github.io/Switch-Swe/"
+      }
+    ],
+    "image": "assets/images/papers/switch-swe.png",
+    "image_alt": "Switch-SWE results: task switching reduces completion and increases cost.",
+    "image_source": "https://arxiv.org/html/2611.02017v1/swe-switch-intro.png"
   },
   {
     "id": "blamebench",
@@ -305,7 +351,7 @@
       "Zejia Weng",
       "Jiangtong Li"
     ],
-    "venue": "ICLR 2027 Under Review",
+    "venue": "CVPR 2027 Under Review",
     "role": "First author",
     "status": "preprint",
     "summary": "Separates perception from reasoning with 2,500 task-grounded questions to diagnose multimodal models.",
@@ -327,26 +373,6 @@
     "role": "Co-first author",
     "status": "preprint",
     "summary": "Aligns multi-step visual latent states with a frozen text decoder during training for efficient inference.",
-    "links": [],
-    "image": "",
-    "image_alt": "",
-    "image_source": ""
-  },
-  {
-    "id": "deltaedit",
-    "title": "DeltaEdit: In-context Image Editing with Pair-wise Image Instruction",
-    "authors": [
-      "Bingjie Gao*",
-      "Shuochen Chang*",
-      "Qingyang Liu",
-      "Shuai Yang",
-      "Fengjun Guo",
-      "Li Niu"
-    ],
-    "venue": "AAAI 2027 Under Review",
-    "role": "Co-first author",
-    "status": "preprint",
-    "summary": "Uses paired images as instructions to specify transformations for in-context image editing.",
     "links": [],
     "image": "",
     "image_alt": "",

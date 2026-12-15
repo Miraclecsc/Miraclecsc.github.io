@@ -44,15 +44,15 @@
   <main id="main">
     <section id="about-me" aria-labelledby="about-title">
       <h2 id="about-title">👋 About Me</h2>
-      <p class="intro">Hi! I am a master's student in Computer Science and Technology at <a href="https://www.sjtu.edu.cn/">Shanghai Jiao Tong University (SJTU)</a>, where I received my bachelor's degree in 2025. I am currently a post-training intern at StepFun.</p>
-      <p class="intro">My research interests include agentic post-training, multimodal large language models, and efficient reasoning.</p>
+      <p class="intro">Hi! I am a master's student in Computer Science and Technology at <a href="https://www.sjtu.edu.cn/">Shanghai Jiao Tong University (SJTU)</a>, where I received my bachelor's degree in 2025. I am currently a foundation-model post-training intern at StepFun, working on computer use and general-purpose agents.</p>
+      <p class="intro">My research interests include agentic post-training, large language models, and efficient reasoning and architectures.</p>
     </section>
 
     <section id="education" aria-labelledby="education-title">
       <h2 id="education-title">📖 Education</h2>
       <div class="education-entry">
         <img class="university-logo" src="assets/images/sjtu-logo.png" alt="SJTU logo" width="84" height="84">
-        <div class="education-text"><p><span class="date">2025.09 – Present</span>, M.S. Student</p>
+        <div class="education-text"><p><span class="date">2025.09 – 2028.03 (expected)</span>, M.S. Student</p>
         <p>Computer Science and Technology</p>
         <p>Shanghai Jiao Tong University, Shanghai, China</p></div>
       </div>
@@ -74,10 +74,10 @@
     <section id="publications" aria-labelledby="publications-title">
       <h2 id="publications-title">📝 Publications</h2>
       <p class="publication-note">My name is in <strong>bold</strong>. * denotes equal contribution.</p>
-      <h3 class="group-heading" id="accepted">Accepted Papers <span>9 papers</span></h3>
+      <h3 class="group-heading" id="accepted">Accepted Papers <span>{{ACCEPTED_COUNT}} papers</span></h3>
       <div class="paper-list">{{ACCEPTED}}</div>
       <!-- Preprints temporarily hidden. Remove this comment wrapper to restore.
-      <h3 class="group-heading" id="preprints">Preprints <span>6 manuscripts under review</span></h3>
+      <h3 class="group-heading" id="preprints">Preprints <span>{{PREPRINT_COUNT}} manuscripts under review</span></h3>
       <div class="paper-list">{{PREPRINTS}}</div>
       -->
     </section>
@@ -85,9 +85,11 @@
     <section id="experience" aria-labelledby="experience-title">
       <h2 id="experience-title">💻 Experience</h2>
       <ul class="internship-list">
-        <li><span class="date">2026.06 – Present</span>, StepFun, Post-Training Intern.</li>
-        <li><span class="date">2025.11 – 2026.05</span>, TikTok, ByteDance, Research Intern.</li>
-        <li><span class="date">2025.04 – 2025.10</span>, 4Paradigm, Research Intern.</li>
+        <li><span class="date">2026.06 – Present</span>, StepFun, Post-Training Intern of Foundation Model.
+          <p class="experience-detail">Computer use agents; working and personal agents; recursive self-improvement; and tool-integrated visual reasoning.</p>
+          <p class="experience-detail">Technical reports: <a href="https://www.stepfun.com/step-5">Step 5</a> · <a href="https://platform.stepfun.ai/blog/inside-step-5-preview">Inside Step 5 Preview</a></p></li>
+        <li><span class="date">2025.11 – 2026.05</span>, TikTok, ByteDance, Research Intern.<p class="experience-detail">Multimodal pre-training and mid-training, reasoning and agentic post-training, and unified understanding and generation.</p></li>
+        <li><span class="date">2025.04 – 2025.10</span>, 4Paradigm, Research Intern.<p class="experience-detail">Multilingual conversational models: multi-task data, supervised fine-tuning, and direct preference optimization for Phancy.</p></li>
       </ul>
     </section>
 

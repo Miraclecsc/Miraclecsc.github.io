@@ -27,11 +27,11 @@ for img in page.images:
     assert 'alt' in img and img.get('width') and img.get('height'),img
     assert img['alt'] or img.get('aria-hidden')=='true',img
 papers=json.loads((ROOT/'data/publications.json').read_text())
-assert sum(p['status']=='accepted' for p in papers)==9
-assert sum(p['status']=='preprint' for p in papers)==6
+assert sum(p['status']=='accepted' for p in papers)==10
+assert sum(p['status']=='preprint' for p in papers)==5
 assert all(p['id'] in page.ids and p['summary'] in content for p in papers if p['status']=='accepted')
 assert 'preprints' not in page.ids
 assert all(p['id'] not in page.ids and p['summary'] in content for p in papers if p['status']=='preprint')
 assert 'Lorem' not in content and '{{' not in content and 'YOUR_' not in content
 assert 'Shuochen Chang' in content and 'avatar.jpg' in content
-print(f'PASS: six sections in order, 9 visible papers, 6 preprints preserved in comments, {len(page.images)} images, all local links and anchors resolve.')
+print(f'PASS: six sections in order, 10 visible papers, 5 preprints preserved in comments, {len(page.images)} images, all local links and anchors resolve.')

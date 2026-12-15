@@ -4,9 +4,9 @@ Figures are reproduced from the author repositories or public preprints listed b
 
 The profile image was supplied by the site owner.
 
-- **Why Struggle with Continuous Latents? Interpretable Discrete Latent Reasoning via Rendered Compression**: [assets/images/papers/discrete-latent.png](https://arxiv.org/html/2606.29712v1/model_4.png)
+- **Why Struggle with Continuous Latents? Interpretable Discrete Latent Reasoning via Rendered Compression**: [assets/images/papers/discrete-latent.png](https://arxiv.org/html/2606.29712v2/model_4.png)
 
-- **Unlocking the Black Box of Latent Reasoning: An Interpretability-Guided Approach to Intervention**: [assets/images/papers/latent-intervention.png](https://raw.githubusercontent.com/Miraclecsc/Interpretable-Latent-Intervention/main/assets/coconut.pdf.png)
+- **Unlocking the Black Box of Latent Reasoning: An Interpretability-Guided Approach to Intervention**: [assets/images/papers/latent-intervention.png](https://raw.githubusercontent.com/Miraclecsc/Interpretable-Latent-Intervention/main/assets/intervention_gains.pdf.png)
 
 - **D³ToM: Decider-Guided Dynamic Token Merging for Accelerating Diffusion MLLMs**: [assets/images/papers/d3tom.png](https://arxiv.org/html/2511.12280v1/imgs/model.png)
 
@@ -23,3 +23,11 @@ The profile image was supplied by the site owner.
 - **SJTU logo**: https://whynothaha.github.io/personal_page/images/sjtu_logo.png (Shanghai Jiao Tong University emblem, as used on the reference homepage).
 
 - Sidebar icons: Font Awesome Free 6.x (https://github.com/FortAwesome/Font-Awesome), CC BY 4.0. SVG source notices retained.
+
+## 2026-12-15 update
+
+- **Bayesian GRPO**: https://arxiv.org/html/2610.25418v2/model.png — Figure 1, the selection and two-stage training framework.
+- **Switch-SWE** (still hidden with the other preprints): https://arxiv.org/html/2611.02017v1/swe-switch-intro.png — Figure 1, completion and cost under task switching.
+- **Latent Intervention**: replaced the general CoT/CoConut background illustration with the official repository's intervention-gain results figure.
+- DLR Figure 2 was checked against v2; its image bytes match the previous local figure.
+- Images are displayed without cropping, at their natural aspect ratio; clicking opens the full local image.

@@ -29,3 +29,11 @@
 ## 配图
 
 使用对应论文的真实图像，见 [ASSET_SOURCES.md](ASSET_SOURCES.md)。OmniPresent 图像来自已链接的早期公开版本。尚未找到公开图像的论文不使用占位图或生成图。
+
+## 2026-12-15 resume reconciliation
+
+The supplied `Shuochen_Chang_Resume-3.pdf` is the source for current author order, venue/status, education, and experience. Updates: Pairwise-Guided Image Stylization is accepted at AAAI 2027 (co-first author), Seeing Before Agreeing is second-author without equal-contribution marks, and BlameBench is under review at CVPR 2027. There are now 10 accepted papers and 5 under-review manuscripts. Prior preprint visibility is preserved.
+
+New paper/code/project links were extracted directly from PDF annotations. Bayesian GRPO (2610.25418), Switch-SWE (2611.02017), and DLR v2 were checked against arXiv HTML, including figure captions. No acceptance-news month was invented for AAAI 2027: the resume gives a venue, not an acceptance date. Existing news dates above were retained, not independently re-verified in this update. The old title DeltaEdit was replaced by the resume title while retaining its stable internal anchor.
+
+No personal phone number or complete resume PDF was added to the public site. StepFun experience is summarized at the research-area level.

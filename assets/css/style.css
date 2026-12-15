@@ -32,3 +32,8 @@ main{min-width:0}section{margin-bottom:32px;scroll-margin-top:12px}h2{font-size:
 .profile .location{color:#41474d}.intro a,.internship-list strong{font-weight:400}
 @media(max-width:760px){.contact-links{display:block;margin-top:7px}.contact-links li{margin:6px 0}.profile{align-items:flex-start}.profile h1{margin-top:0}}
 @media(max-width:520px){.education-entry{grid-template-columns:60px minmax(0,1fr);gap:12px;margin:14px 0}.university-logo{width:60px;height:60px}.education-text p,.education-text .date{font-size:15px;line-height:1.5}.profile .location,.contact-links{font-size:14px}.contact-icon{width:14px;height:14px}}
+
+/* Keep full paper figures readable at their natural aspect ratio. */
+.paper-figure img{height:auto;max-height:260px;object-fit:contain}
+.experience-detail{margin:5px 0 0;color:var(--muted);font-size:15px;line-height:1.65}
+@media(max-width:520px){.paper-figure img{max-height:300px}}
