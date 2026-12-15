@@ -74,4 +74,4 @@ python3 scripts/check.py
 
 当前发布来源是 `master / (root)`。账户为 GitHub Free 时，Pages 源仓库必须公开；私有仓库需要支持私有仓库 Pages 的付费方案。历史构建成功不代表当前仍有发布权限。本次 API 返回：`Page is disabled because the current plan does not support GitHub Pages for private repositories.`
 
-恢复前需由仓库所有者决定公开仓库或升级方案。公开会包含源码和 Git 历史。在投论文延续既有隐藏设置；数据已按新简历更新。
+经仓库所有者确认，已将仓库改为 Public，并重新保存 `master / (root)` 发布来源、触发 Pages 构建。在投论文延续既有隐藏设置；数据已按新简历更新。今后若改回 Private，需要相应付费方案才能继续使用 Pages。
